@@ -11,11 +11,6 @@ os.system('cls')
 #  ler os dados de fornecedor.csv e mostrar
 # de forma organizada no terminal
 
-from dataclasses import dataclass
-import os
-os.system('cls' if os.name == 'nt' else 'clear')
-
-
 @dataclass
 class Fornecedor:
     nome: str
