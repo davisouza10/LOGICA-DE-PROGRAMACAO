@@ -1,0 +1,38 @@
+/*ZERAR AS CONFIGURAÇOES DO NAVEGADOR. */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* MUDA SOMENTE O TÍTULO. */
+h1{
+    font-size: 40px;
+    font-family: verdana;
+    color: blue;
+}
+
+/* MUDA SOMENTE O TEXTO NO PARÁGRAFO. */
+p {
+    font-size: 14px;
+    color: red;
+}
+
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-index {
+    background-image: url(img/bg-index.avif);
+}
+
+.body-sobre {
+    background-image: url(img/bg-sobre.avif);
+}
+
+.body-sevicos {
+    background-image: url(img/bg-servicos.avif);
+}
