@@ -35,3 +35,26 @@ nav {
     width: 100%;
     top: 0;
 }
+
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-index {
+    background-image: url('img/bg-index.jpg');
+}
+
+.body-sobre {
+    background-image: url('img/bg-sobre.jpg');
+}
+
+.body-servicos {
+    background-image: url(img/bg-sevicos.jpg);
+}
+
+.body-produtos {
+    background-image: url(img/bg-produtos.jpg);
+}
